@@ -18,7 +18,7 @@ SELECT * FROM @mitabla
 ```
 En el ejemplo de arriba podemos ver como se ejecuta una tabla temporal, la misma se crea mediante la sentencia DECLATE @nombreDeTabla TABLE (campo1 tipoValor, campo2 tipoValor). Esta sentencia al ejecutarla se crea la tabla y se destruye, por lo que seguidamente se pude hacer la inserción de registros a la tabla por ejemplo países como se muestra en la imagen de arriba, por último, mostrar estos elementos. Con esto lo que estamos haciendo es creando la tabla, insertando registros y mostrándolos como los podemos ver en la imagen de abajo.
 
-![imagen5.jpg](/imagen5.jpg)
+![tabla1](http://drive.google.com/uc?export=view&id=1u1jV465T-IH-gEVX9t60Et9mjdlfNQmC)
 
 # Tabla temporal física
 Este tipo de tablas a diferencia de la tabla temporal en memoria va a existir en la base de datos hasta que reiniciemos el servicio, allí es cuando esta tabla se elimina. 
@@ -37,7 +37,7 @@ DROP TABLE #mitabla
 
 Como vemos la manera de escribir la sentencia de creación es diferente a la forma en memoria, acá lo que sucede es que la creación se hace de la misma manera que una tabla convencional, la diferencia está en que a la hora de nombrar la tabla lo hacemos anteponiendo el signo numeral # al nombre de la tabla quedando CREATE TABLE #nombreTabla (campo1 tipoDato, campo2 tipoDato). Después podemos hacer las inserciones en la tabla de manera normal y por ejemplo un select para ver lo que se agregó, algo que se suele hacer al terminar de hacer pruebas o ejecuciones en estas tablas es hacer un DROP de la tabla para liberar espacio en memoria.
 
-![imagen_6.jpg](/imagen_6.jpg)
+![Tabla2](http://drive.google.com/uc?export=view&id=1u1jV465T-IH-gEVX9t60Et9mjdlfNQmC)
 
 ## Implementación de una tabla temporal dentro de un script especifico
 En este script de ejemplo veremos la creación de una tabla que va a almacenar los turnos de todos los pacientes de una clínica, una vez que tengamos la tabla se va a recorrer para sacar los turnos de un paciente en específico, y una vez que hayamos obtenido estos datos filtrados vamos a conectarlos con una tabla real llamada pacientes que pertenece a la base de datos, esto lo hacemos porque en ocasiones los select principales que tienen las consultas utilizan muchos inner joins y estos generan una demora excesiva en el store procedure, por lo cual esta es una manera de optimizar todo esto, de alivianar un poco a la consulta principal. 
