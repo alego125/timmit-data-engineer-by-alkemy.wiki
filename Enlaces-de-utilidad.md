@@ -53,75 +53,125 @@
 # UNIDAD 7 (Docstrings)
 ----
 [1 - Como documentar tu codigo en python - pywombat](https://pywombat.com/articles/docstring-python)
+
 [2 - Sphinx documentacion](https://www.sphinx-doc.org/en/master/)
+
 [3 - PEP257 docstring convecion](https://peps.python.org/pep-0257/)
+
 [4 - Restructured text wikipedia](https://es.wikipedia.org/wiki/ReStructuredText)
+
 [5 - Docstring curso python - hektor profe](https://docs.hektorprofe.net/python/documentacion-y-pruebas/docstrings/)
+
 [6 - Documentacion con sphinx y python](https://medium.com/qu4nt/documentaci%C3%B3n-con-sphinx-y-python-9a777403cb68)
+
 [7 - RiotWatcher Documentacion de codigo](https://readthedocs.org/projects/riot-watcher/downloads/pdf/latest/)
+
 [8 - NumPy documentacion de codigo](https://numpy.org/doc/stable/)
+
 [9 - Documentando packetes de python con sphinx y readthedoc](https://brendanhasz.github.io/2019/01/05/sphinx.html)
+
 [10 - Guia sphinx - documentacion oficial](https://martinber.github.io/guia-sphinx/)
 
 # UNIDAD 8 (PEP8 y Flake8)
 ---
 [1 - PEP8 python guia](https://peps.python.org/pep-0008/)
+
 [2 - Codigos de error de flake8 reglas](https://www.flake8rules.com/)
+
 [3 - Como escribir buen codigo python con PEP8](https://realpython.com/python-pep8/)
+
 [4 - Python PEP8 - El libro de python](https://ellibrodepython.com/python-pep8)
+
 [5 - Autopep8 - pypi](https://pypi.org/project/autopep8/)
 
 # UNIDAD 9 (Manejo de excepciones)
 ---
 [1 - Build in exception documentacion oficial de python](https://docs.python.org/3/library/exceptions.html)
+
 [2 - Errores y excepciones documentacion oficial de python](https://docs.python.org/3/tutorial/errors.html)
+
 [3 - Manejo de excepciones try-except-else-finally](https://www.devinline.com/2015/04/exception-handling-in-python.html)
+
 [4 - Introduccion a las excepciones - real python ](https://realpython.com/python-exceptions/)
+
 [5 - Manejo de excepciones - por que necesitamos la clausula finally](https://stackoverflow.com/questions/11551996/why-do-we-need-the-finally-clause-in-python)
+
 [6 - Excepciones en pytho - el libro de python](https://ellibrodepython.com/excepciones-try-except-finally#:~:text=Tambi%C3%A9n%20se%20puede%20capturar%20diferentes,%22Problema%20de%20tipos!%22))
 
 # UNIDAD 10 (Unittest)
 ---
 [1 - Infreaestructura de test unitarios - documentacion oficial](https://docs.python.org/es/3.10/library/unittest.html)
+
 [2 - Comenzado con test unitarios - realpython](https://realpython.com/python-testing/)
+
 [3 - Herencia de clases](https://www.programacionfacil.org/cursos/python_poo/python_poo_6_herencia_de_clases_superclases_y_subclases.html)
+
 [4 - Minicurso Unitttest](https://www.youtube.com/watch?v=1UtkZHHOBWo&list=PLjM3-neCG6qzC-1vbOoEHMGT3kkhrnfCt)
+
 [5 - mypy](https://mypy.readthedocs.io/en/stable/getting_started.html)
+
 [6 - Python unittest vs pytest](https://www.pythonpool.com/python-unittest-vs-pytest/)
+
 [7 - Github de ejemplos de codigo](https://github.com/parisnakitakejser/video-tutorial-python-code)
 
 # UNIDAD 11 (Documentar Tests)
 ---
 [1 - Drive con info de secuencia de testing - practica](https://drive.google.com/file/d/1NdiVteJG-QSwbuM4IpK9RGKynSAXDSn7/view)
+
 [2 - CheatSheet de markdown](https://www.markdownguide.org/cheat-sheet/)
+
 [3 - Drive con txt file de testing - practica](https://drive.google.com/file/d/1FYZwGcpEN2EJSFJ-3rwbVC80erebBs3h/view)
+
 [4 - Doctest documentacion oficial de python](https://docs.python.org/3/library/doctest.html)
+
 [5 - Sintaxis de markdown para el armado de graficos testing](https://mermaid-js.github.io/mermaid/#/)
+
 [6 - Introduccion a mocks en python](https://www.youtube.com/watch?v=xT4SV7AH3G8)
+
 [7 - Mockear tests en pytho - paradigma](https://www.paradigmadigital.com/dev/mockear-tests-python/)
+
 [8 - Decoracion de test unitarios con mock de python](https://medium.com/@arlindont/python-unittest-mock-decorator-ab32c22a12ff)
+
 [9 - Como crear documentacion de las pruebas](https://www.freecodecamp.org/espanol/news/como-crear-documentacion-de-tus-pruebas-de-python/)
+
 [10 - Github del paquete doc from test](https://github.com/ceddlyburge/docs-from-tests-example)
+
 [11 - Sys parametros y funciones especificas del sitema](https://docs.python.org/es/3/library/sys.html)
+
 [12 - Selenium](https://www.selenium.dev/)
+
 [13 - Definicion de test coverage](https://learn.microsoft.com/en-us/answers/questions/778016/test-coverage-definition-unit-testing.html)
 
 # Unidad 12 (CI/CD)
 ---
 [1 - Introduccion a Jenkins](https://sentrio.io/blog/que-es-jenkins/#:~:text=Jenkins%20es%20un%20servidor%20open,nuevas%20versiones%20a%20los%20usuarios)
+
 [2 - Que es jekins y como funciona](https://kryptonsolid.com/que-es-jenkins-y-como-funciona/)
+
 [3 - Que son la integracion y distribucion continua](https://www.redhat.com/es/topics/devops/what-is-ci-cd)
+
 [4 - Aprende guit jugando](https://learngitbranching.js.org/?locale=es_AR)
+
 [5 - Jenkins - pagina oficial](https://www.jenkins.io/)
+
 [6 - que es git stash](https://www.atlassian.com/git/tutorials/saving-changes/git-stash)
+
 [7 - Jenkins 2022 - primeros pasos CI/CD](https://www.youtube.com/watch?v=oUTGnoQzciU)
+
 [8 - Instalar jenkins](https://www.youtube.com/watch?v=ueYtKTp_HJ0)
+
 [9 - Jenkins que es ci/cd](https://www.youtube.com/watch?v=8E64p6KjFF8)
+
 [10 - Curso 2021 Jenkins](https://www.youtube.com/watch?v=DpoKXjuWKwE&list=PLdOotbFwzDIiU4Hs8ySZr-phOeGMBY_3D)
+
 [11 - Jenkins](https://www.youtube.com/playlist?list=PLRFOqDrY-6ns9LOJn1XU0oOICnu8up26x)
+
 [12 - Buenas practicas para escribir commits](https://midu.dev/buenas-practicas-escribir-commits-git/)
+
 [13 - Git stash - pagina oficial de git](https://git-scm.com/docs/git-stash)
+
 [14 - Git stash - guardar cambios en memoria y recuperarlos despues](https://platzi.com/clases/1557-git-github/19984-stash/)
+
 [15 - Guia de introduccion a git y github](https://nvda.es/documentacion/desarrollo/documentacion-de-la-comunidad-hispanohablante/guia-de-introduccion-a-git-y-github/)
 
 # Unidad 13 (Base de datos relacionales DDL, DML, DCL y TCL)
