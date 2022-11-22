@@ -264,3 +264,34 @@
 [9 - Docker Metabase](https://hub.docker.com/r/metabase/metabase/)
 
 [10 - Explorar datos en dataset](https://superset.apache.org/docs/creating-charts-dashboards/exploring-data/)
+
+# Unidad 16 (SQLAlchemy)
+----
+
+[1 - Turotial python SQLAlchemy](https://j2logo.com/python/sqlalchemy-tutorial-de-python-sqlalchemy-guia-de-inicio/)
+
+[2 - Todo sobre la libreria SQLAlchemy](https://entrenamiento-frameworks-web-python.readthedocs.io/es/latest/leccion2/sqlalchemy.html)
+
+[3 - Engine configuration](https://docs.sqlalchemy.org/en/20/core/engines.html#sqlalchemy.engine.url.URL)
+
+[4 - PostgreSQL comandos mas importantes](https://medium.com/thedevproject/most-important-sql-postgresql-commands-that-you-need-to-know-65f4197233a1)
+
+[5 - Comandos mas usados en postresql - platzi](https://platzi.com/clases/1480-postgresql/24849-comandos-mas-utilizados-en-postgresql/)
+
+[6 - Crear role en postgresql - documentacion oficial](https://www.postgresql.org/docs/8.1/sql-createrole.html)
+
+[7 - conectarse a postgresql por linea de comandos](https://ciksiti.com/es/chapters/8844-connect-to-postgresql-database-command-line-windows)
+
+[8 - Usar SQLAlchemy orm para acceder a mongodb](https://www.cdata.com/kb/tech/mongodb-python-sqlalchemy.rst)
+
+[9 - sqlalchemy documentacion oficial](https://docs.sqlalchemy.org/en/20/index.html)
+
+[10 - Tutorial SQLAlchemy](https://misovirtual.virtual.uniandes.edu.co/codelabs/tutorial-SQLAlchemy-Python-ejemplo/index.html?index=..%2F..index#6)
+
+[11 - PyPi PyMysql](https://pypi.org/project/pymssql/)
+
+[12 - Prevenir que sqlalchemy haga identity_insert](https://stackoverflow.com/questions/57740618/prevent-sqlalchemy-from-automatically-setting-identity-insert)
+
+[13 - Acceder a mysql a travez del orm sqlalchemy](https://www.cdata.com/kb/tech/mysql-python-sqlalchemy.rst)
+
+[14 - Minicurso sqlalchemy youtube](https://www.youtube.com/watch?v=yeN_3jdyCho)
