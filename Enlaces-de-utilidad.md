@@ -241,3 +241,26 @@
 [32 - Optimizacion de Query en SQL server](https://www.sqlshack.com/query-optimization-techniques-in-sql-server-tips-and-tricks/)
 
 [33 - Manejo de la sentencia WHERE](https://www.informit.com/articles/article.aspx?p=27015&seqNum=5)
+
+# Unidad 15 (Teradata)
+----
+
+[1 - Extencion jupyter con docker para teradata](https://hub.docker.com/r/teradata/jupyterlab-extensions)
+
+[2 - Que es un almacen de datos](https://www.oracle.com/ar/database/what-is-a-data-warehouse/)
+
+[3 - PDF Introduccion tecnica a Teradata](https://www.businessintelligence.info/resources/assets/teradata/teradata_tech_overview_sp.pdf)
+
+[4 - Instroduccion a teradata](https://docs.teradata.com/r/xrmOxQlXa0ETFi5lPxHJaQ/uG5LMkRGEXLztxOk9dJBNw)
+
+[5 - Procesador virtual](https://docs.teradata.com/r/Teradata-VantageTM-Database-Introduction/March-2019/Teradata-Database-Hardware-and-Software-Architecture/Virtual-Processors)
+
+[6 - Tutorial teradata](https://www.javatpoint.com/teradata#:~:text=Teradata%20is%20a%20parallel%20open,by%20a%20company%20named%20Teradata)
+
+[7 - Cloud Data lake vs data wherehouse vs datamart](https://www.ibm.com/cloud/blog/cloud-data-lake-vs-data-warehouse-vs-data-mart)
+
+[8 - Docker Superset](https://hub.docker.com/r/teradata/superset)
+
+[9 - Docker Metabase](https://hub.docker.com/r/metabase/metabase/)
+
+[10 - Explorar datos en dataset](https://superset.apache.org/docs/creating-charts-dashboards/exploring-data/)
