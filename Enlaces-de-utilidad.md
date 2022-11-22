@@ -177,35 +177,67 @@
 # Unidad 13 (Base de datos relacionales DDL, DML, DCL y TCL)
 ---
 [1 - Significado de DDL,DML y TCL](https://platzi.com/blog/que-es-ddl-dml-dcl-y-tcl-integridad-referencial/)
+
 [2 - DDL y DML Ejemplo para ver la diferencia](https://thedevelopmentstages.com/ddl-y-dml-ejemplos/)
+
 [3 - DML, TCL, DDL, DCL](http://www.tierradelazaro.com/wp-content/uploads/2016/12/DDL-DML-DCL-TCL.pdf)
+
 [4 - Diferencia entre DCL, DML y DDL](https://www.todopostgresql.com/diferencias-entre-ddl-dml-y-dcl/)
+
 [5 - Ejemplos de sql server](https://github.com/Microsoft/sql-server-samples/tree/master/samples)
+
 [6 - Como eliminar el inicio de sesion en sql server](https://www.sqlshack.com/es/como-bajar-o-eliminar-el-inicio-de-sesion-de-sql-server-y-todas-sus-dependencias/)
+
 [7 - Autoincrement primary key en sql server](https://stackoverflow.com/questions/10991894/auto-increment-primary-key-in-sql-server-management-studio-2012)
+
 [8 - SQL Online compiler](https://sqliteonline.com/)
+
 [9 - SQL Ejercicios - Hackerrank](https://www.hackerrank.com/domains/sql)
+
 [10 - Juego SQL murder mistery - Juego sql](https://mystery.knightlab.com/)
+
 [11 - Foreign Keys en SQL Server](https://www.tutorialsteacher.com/sqlserver/create-foreign-keys)
+
 [12 - Matar Todos los procesos en SQL server managment studio](https://www.kodyaz.com/articles/kill-all-processes-of-a-database.aspx)
+
 [13 - Resolver problema de borrado de base de datos por uso de la misma](https://stackoverflow.com/questions/7469130/cannot-drop-database-because-it-is-currently-in-use)
+
 [14 - SQL Sever constraint foreign key](https://www.w3schools.com/sql/sql_foreignkey.asp#:~:text=A%20FOREIGN%20KEY%20is%20a,the%20referenced%20or%20parent%20table.)
+
 [15 - Docker microsoft server - Imagen basada en ubuntu](https://hub.docker.com/_/microsoft-mssql-server)
+
 [16 - Como exportar script de base de datos en sql server managment studio](https://www.youtube.com/watch?v=H3b0cCw6TmM)
+
 [17 - Crendo un contenedor de MySQL con Docker](https://ed.team/blog/creando-un-contenedor-de-mysql-con-docker)
+
 [18 - Introducción y resumen del operador logico SQL Like](https://www.sqlshack.com/es/introduccion-y-resumen-del-operador-logico-sql-like/)
+
 [19 - SQL Exists con ejemplos practicos](https://www.sqlshack.com/es/introduccion-y-resumen-del-operador-logico-sql-like/)
+
 [20 - Group by documentacion practica IBM](https://www.ibm.com/docs/es/qmf/12.1.0?topic=queries-group-by)
+
 [21 - Clausula order by](https://support.microsoft.com/es-es/office/cl%C3%A1usula-order-by-e8ea47f7-5388-460a-bec8-dcc81792d762)
+
 [22 - Vistas en SQL Server](https://learn.microsoft.com/es-es/sql/relational-databases/views/views?view=sql-server-ver16)
+
 [23 - Como usar el having en SQL Server con ejemplos](https://estradawebgroup.com/Post/-Como-usuar-el-Having-en-SQL-Server-con-ejemplos-/20419)
+
 [24 - Pytds driver de conexion de python con sql server](https://github.com/denisenkom/pytds)
+
 [25 - Pyodbc driver de conexion python mas comun para SQL Server](https://github.com/mkleehammer/pyodbc/wiki/Getting-started)
+
 [26 - Microsoft server SQL - Sqlalchemy](https://www.codigomaestro.com/mssql/encontrar-direccion-ip-de-todas-las-conexiones-de-sql-server/)
+
 [27 - SQL SErver](https://drive.google.com/drive/folders/1F6voab91To6oXFoN9OuLWeSK8FxNGfu9)
+
 [28 - Optimizacion de consultas SQL Server](https://www.linkedin.com/pulse/optimizaci%C3%B3n-de-consultas-sql-diego-mart%C3%ADn-vacarezza/?originalSubdomain=es)
+
 [29 - Condiciones de filtro WHERE](https://use-the-index-luke.com/es/sql/where/condiciones-complicadas/logica-inteligente)
+
 [30 - Microsoft Word](https://www.emagister.com/uploads_courses/Comunidad_Emagister_62485_62485.pdf)
+
 [31 - Guia de arquitectura de procesamiento de consultas](https://learn.microsoft.com/es-es/sql/relational-databases/query-processing-architecture-guide?view=sql-server-ver16)
+
 [32 - Optimizacion de Query en SQL server](https://www.sqlshack.com/query-optimization-techniques-in-sql-server-tips-and-tricks/)
+
 [33 - Manejo de la sentencia WHERE](https://www.informit.com/articles/article.aspx?p=27015&seqNum=5)
