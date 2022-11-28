@@ -295,3 +295,244 @@
 [13 - Acceder a mysql a travez del orm sqlalchemy](https://www.cdata.com/kb/tech/mysql-python-sqlalchemy.rst)
 
 [14 - Minicurso sqlalchemy youtube](https://www.youtube.com/watch?v=yeN_3jdyCho)
+
+Unidad 17 (Acceso a diferentes tipos de datos CSV,JSON,API REST, etc)
+----
+
+[1 - ¿Que es una rest api?](https://www.redhat.com/en/topics/api/what-is-a-rest-api)
+
+[2 - Cuales son las ventajas de una rest api para un proyecto y para que sirve una rest api](https://www.redhat.com/en/topics/api/what-is-a-rest-api)
+
+[3 - como guardar texto, JSON y CSV en un archivo de python](https://es.acervolima.com/guardar-texto-json-y-csv-en-un-archivo-en-python/)
+
+[4 - Leer y guardar archivos CSV y JSON con pandas - YouTube](https://www.youtube.com/watch?v=jw8kUnS_1Uk)
+
+[5 - Archivos JSON con python lectura y escritura](https://www.analyticslane.com/2018/07/16/archivos-json-con-python/)
+
+[6 - Diferencia entre r+, w+ y a+ en la funcion open() de python](https://mkyong.com/python/python-difference-between-r-w-and-a-in-open/)
+
+[7 - Ejemplo de clasificador de historias con python](https://github.com/fgpalacios/history-classifier)
+
+[8 - Imagen de api flask tiangolo](https://hub.docker.com/r/tiangolo/uwsgi-nginx-flask/)
+
+[9 - Codigo de respuesta y mensaje de error de una api rest](https://www.ibm.com/docs/es/odm/8.5.1?topic=api-rest-response-codes-error-messages)
+
+[10 - Que son los parametros GET](https://www.seobility.net/es/wiki/Par%C3%A1metro_GET)
+
+[11 - Como se crea una pai rest tutorial](https://j2logo.com/flask/tutorial-como-crear-api-rest-python-con-flask/)
+
+[12 - Documentando una api con swagger](https://antoniofernandez.com/documentar-api-swagger/)
+
+[13 - Interactuando con web services con python](https://realpython.com/api-integration-in-python/)
+
+Unidad 18 (Bases de datos no relacionales)
+----
+[1 - ¿Que es mongoDB?](https://www.mongodb.com/es/what-is-mongodb)
+
+[2 - ¿Que es amazon DynamoDB?](https://docs.aws.amazon.com/es_es/amazondynamodb/latest/developerguide/Introduction.html)
+
+[3 - DynamoDB para principiantes en aws](https://aprenderbigdata.com/dynamodb/)
+
+[4 - Descargar MongoDB community server](https://www.mongodb.com/try/download/community)
+
+[5 - Imagen oficial de mongo docker](https://hub.docker.com/_/mongo)
+
+[6 - Portal de desarrollador riot games para usar la api de juegos](https://developer.riotgames.com/apis#league-v4/GET_getChallengerLeague)
+
+[7 - Neo4j base de datos en base de graphos](https://neo4j.com/product/neo4j-graph-database/)
+
+[8 - MongoDB manual de uso - db.CreateCollection()](https://www.mongodb.com/docs/manual/reference/method/db.createCollection/)
+
+[9 - Caracteristicas de amazon DynamoDB](https://aws.amazon.com/es/dynamodb/features/?pg=dynamodbt&sec=hs)
+
+[10 - Entrenamiento digital en amazon aws](https://explore.skillbuilder.aws/learn/course/external/view/elearning/326/amazon-dynamodb-service-introduction)
+
+[11 - Como instalar mongoDB en windows, linux y mac](https://platzi.com/blog/como-instalar-mongodb-en-window-linux-y-mac/#:~:text=Ejecutando%20MongoDB%20en%20Windows,de%20las%20bases%20de%20datos.&text=Verificar%20la%20direcci%C3%B3n%20d%C3%B3nde%20se,consola%20el%20binario%20mongo.exe%20.)
+
+[12 - MongoDB con python - platzi](https://platzi.com/clases/1425-mongo-2018/15554-mongo-db-con-python/)
+
+[13 - Python mongoDB driver](https://jarroba.com/python-mongodb-driver-pymongo-con-ejemplos/)
+
+[14 - MongoDB shell mongosh](https://www.mongodb.com/docs/mongodb-shell/#the-mdb-shell-versus-the-legacy-mongo-shell)
+
+[15 - Manual mongoDB $group (aggregation)](https://www.mongodb.com/docs/manual/reference/operator/aggregation/group/#mongodb-pipeline-pipe.-group)
+
+Unidad 19 y 20 (Pandas)
+----
+
+[1 - Como colocar el tema oscuro en jupyter notebook](https://www.analyticslane.com/2020/12/21/tema-oscuro-en-jupyter-notebook/)
+
+[2 - Como personalizar un jupyter notebook](https://www.datasource.ai/es/data-science-articles/personaliza-tus-jupyter-notebooks)
+
+[3 - Pandas dataframes](https://www.w3schools.com/python/pandas/pandas_dataframes.asp)
+
+[4 - Que son los pandas dataframe geeksforgeeks](https://www.geeksforgeeks.org/python-pandas-dataframe/)
+
+[5 - Que es pandas.read_csv](https://pandas.pydata.org/docs/reference/api/pandas.read_csv.html)
+
+[6 - Pandas merge dataframe](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.merge.html)
+
+[7 - Pandas groupby](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.groupby.html)
+
+[8 - Pandas melt](https://pandas.pydata.org/docs/reference/api/pandas.melt.html)
+
+[9 - Formula de como calcular los outliers](https://www.educba.com/outliers-formula/)
+
+[10 - Pandas dropna](https://www.digitalocean.com/community/tutorials/pandas-dropna-drop-null-na-values-from-dataframe)
+
+[11 - Como usar un jupyter notebook en un entorno virtual](https://es.acervolima.com/uso-de-jupyter-notebook-en-un-entorno-virtual/#:~:text=Simplemente%20ejecute%20el%20comando%20%22jupyter,kernel%20que%20acaba%20de%20crear.&text=%C2%A1Atenci%C3%B3n%20geek!)
+
+[12 - Multiplicacion de datos con python pandas](https://joserzapata.github.io/courses/python-ciencia-datos/pandas/)
+
+[13 - Pivot y Melt](https://platzi.com/clases/2912-pandas-numpy/47995-pivot-y-melt/#:~:text=El%20m%C3%A9todo%20melt%20toma%20las,Genre%20se%20tiene%20este%20resultado.)
+
+[14 - Combinando datos con pandas merge(), join() y concat()](https://realpython.com/pandas-merge-join-and-concat/)
+
+[15 - Dataset de juicios de brujas](https://www.kaggle.com/datasets/michaelbryantds/witch-trials/code)
+
+[16 - Factores mundiales de muertes datasets](https://www.kaggle.com/datasets/adriandiazny/world-wide-death-factors)
+
+[17 - Diferencia entre splice, slice y split](https://medium.com/@mariacristina.simoes/splice-slice-split-whats-the-difference-cef7c07f2bc)
+
+[18 - Splicing y slicing en python diferencias](https://dking.org/blog/2021/09/slicing-and-splicing-in-javascript-and-python/)
+
+[19 - Pandas melt - youtube](https://www.youtube.com/watch?v=-7QDKz6hWmc&t=523s&ab_channel=LaCartilla)
+
+[20 - Pandas dataframe corr](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.corr.html)
+
+[21 - Datasets de descubrimientos sobre el lavado correcto de manos](https://github.com/manu2492/Dr.-Semmelweis-and-the-Discovery-of-Handwashing/tree/master/datasets)
+
+[22 - Plotly libreria grafica de python](https://plotly.com/python/)
+
+[23 - Pandas get_dummis que es y como se usa](https://pandas.pydata.org/docs/reference/api/pandas.get_dummies.html)
+
+[24 - Github de dataciencence con muchos ejemplos y ejercicicos practicos de pandas](https://github.com/17rsuraj/data-curious/tree/master/TowardsDataScience)
+
+[25 - Datasets de machine learning projects](https://www.kaggle.com/datasets)
+
+[26 - Como ver correlaciones usando pandas y seaborn](https://practicaldatascience.co.uk/data-science/how-to-visualise-correlations-using-pandas-and-seaborn)
+
+[27 - Dash enterprice galllery](https://dash.gallery/Portal/)
+
+[28 - Visualizacion intermedia usando plotly](https://www.kaggle.com/code/thebrownviking20/intermediate-visualization-tutorial-using-plotly#1.-Distplot)
+
+[29 - Dataset de twits de elon musk 2022](https://www.kaggle.com/datasets/marta99/elon-musks-tweets-dataset-2022)
+
+[30 - Graficando en python con usoi de pylab](https://claudiovz.github.io/scipy-lecture-notes-ES/intro/matplotlib/matplotlib.html)
+
+[31 - Documentacion sql alchemy como configurar el engine](https://docs.sqlalchemy.org/en/14/core/engines.html)
+
+[32 - SQLite pagina principal](https://www.sqlite.org/index.html)
+
+[33 - Documentacion oficial de PostgreSQL](https://www.postgresql.org/docs/)
+
+[34 - MySql 8.0 documentacion oficial](https://dev.mysql.com/doc/refman/8.0/en/)
+
+[35 - Pataforma de datos de microsoft](https://www.microsoft.com/es-es/sql-server)
+
+[36 - Python MySQL](https://www.w3schools.com/python/python_mysql_getstarted.asp)
+
+[37 - Vistas, tablas y funciones del sistema SQL Server](https://www.sqlshack.com/es/las-vistastablasfunciones-de-sistema-de-sql-server-preguntas-frecuentes-y-soluciones-a-problemas-de-la-vida-real/)
+
+[38 - Que es sys.sysobject en transactSQL SQL server](https://learn.microsoft.com/es-es/sql/relational-databases/system-compatibility-views/sys-sysobjects-transact-sql?view=sql-server-ver16)
+
+[39 - Instalacion de ODBC microsoft SQL server](https://learn.microsoft.com/en-us/sql/connect/odbc/linux-mac/installing-the-microsoft-odbc-driver-for-sql-server?view=sql-server-ver16)
+
+[40 - Como setyear el nombre de las columnas cuando importamos un dataset a pandas](https://www.adamsmith.haus/python/answers/how-to-set-column-names-when-importing-a-csv-into-a-pandas-dataframe-in-python)
+
+[41 - Github - sql para pandas libreria para usar sql en transacciones con pandas](https://github.com/yhat/pandasql)
+
+[42 - Para que se usa la r antes de la url en un open de python](https://stackoverflow.com/questions/4780088/what-does-preceding-a-string-literal-with-r-mean)
+
+[43 - Funcion merge](https://interactivechaos.com/es/manual/tutorial-de-pandas/dataframes-la-funcion-merge)
+
+[44 - Como escribir consultas SQL en pandas](https://www.linkedin.com/pulse/como-escribir-tus-consultas-sql-en-pandas-vs-carlos-villena-azua/?originalSubdomain=es)
+
+[45 - Filtrado y uso de queries en pandas con python](https://naps.com.mx/blog/uso-de-query-con-pandas-en-python/)
+
+[46 - Trabajando con pandas dataframes en python](https://www.programaenlinea.net/trabajando-con-pandas-dataframes-en-python/)
+
+[47 - Seleccion de indices y etiquetas simultaneamente](https://interactivechaos.com/es/manual/tutorial-de-pandas/dataframes-seleccion-con-indices-y-etiquetas)
+
+[48 - Introduccion y ejemplos de SQLite3 con python](https://parzibyte.me/blog/2017/11/21/python-3-sqlite-3-introduccion-ejemplos/)
+
+[49 - Como construir un mapa interactivo de burbujas con python plotly](https://dev.to/kedarghule/how-to-build-a-interactive-bubble-map-in-python-using-plotly-537p)
+
+[50 - Como crear mapas interactivos con python - youtube](https://www.youtube.com/watch?v=1-6ndLqsy6M)
+
+Unidad 21 (Fundamentos de Hadoop, spark y hive)
+----
+
+[1 - Diferencias entre RDD, Dataframes y datasets en spqrk](https://www.analyticsvidhya.com/blog/2020/11/what-is-the-difference-between-rdds-dataframes-and-datasets/)
+
+[2 - Las 7v del bigdata](https://www.iic.uam.es/innovacion/big-data-caracteristicas-mas-importantes-7-v/)
+
+[3 - Correr mapreduce en un cluster hadoop local](https://dev.to/boyu1997/run-python-mapreduce-on-local-docker-hadoop-cluster-1g46)
+
+[4 - Map reduce python hadoop para novatos](https://blog.matthewrathbone.com/2013/11/17/python-map-reduce-on-hadoop-a-beginners-tutorial.html)
+
+[5 - Aprender como mapreduce trabaja con el bigdata a la par](https://medium.com/geekculture/mapreduce-with-python-5d12a772d5b3)
+
+[6 - Usar pyspark con docker](https://levelup.gitconnected.com/using-docker-and-pyspark-134cd4cab867)
+
+[7 - pyspark sql mudele](https://spark.apache.org/docs/2.3.0/api/python/pyspark.sql.html#pyspark.sql.SparkSession)
+
+[8 - Datasets de clientes de tarjetas de credito](https://www.kaggle.com/datasets/sakshigoyal7/credit-card-customers)
+
+[9 - Apache spark primeros pasos](https://www.linkedin.com/pulse/apache-spark-primeros-pasos-ithreexglobal/?originalSubdomain=es)
+
+[10 - Tutorial apache spark con ejemplos](https://sparkbyexamples.com/)
+
+[11 - Tutorial pyspark haggle](https://www.kaggle.com/code/fatmakursun/pyspark-ml-tutorial-for-beginners/notebook)
+
+[12 - Tutorial pyspark para novatos](https://www.kaggle.com/code/kkhandekar/apache-spark-beginner-tutorial/notebook)
+
+Unidad 22 (Funciones como servicio Lambda function AWS)
+----
+
+[1 - Invocacion local de lambda functions](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/serverless-sam-cli-using-invoke.html)
+
+[2 - Orquestacion de lambda fuctions con step functions](https://docs.aws.amazon.com/es_es/lambda/latest/dg/lambda-stepfunctions.html)
+
+[3 - Dibujo de digramas en aws](https://www.cloudcraft.co/)
+
+[4 - Escribiendo funciones lambda en python](https://www.sphereinc.com/blogs/three-options-and-tips-for-creating-a-python-aws-lambda-function/)
+
+[5 - AWS Lambda function en python](https://www.tutorialspoint.com/aws_lambda/aws_lambda_function_in_python.htm)
+
+[6 - Construyendo lambda funcions en python](https://docs.aws.amazon.com/lambda/latest/dg/lambda-python.html)
+
+[7 - GitHub con ghia de construccion para lambda functions](https://github.com/awsdocs/aws-lambda-developer-guide/tree/main/sample-apps/blank-python)
+
+[8 - Gestion de recursos con lambda functions AWS](https://aws.amazon.com/es/lambda/?nc1=h_ls)
+
+[9 - Como ejecutar codigo sin servidor AWS](https://aws.amazon.com/es/getting-started/hands-on/run-serverless-code/)
+
+[10 - Mejores practicas de lambda functions](https://docs.aws.amazon.com/pdfs/lambda/latest/dg/lambda-dg.pdf#best-practices)
+
+[11 - Permisos en lambda funcitons](https://docs.aws.amazon.com/lambda/latest/dg/lambda-permissions.html)
+
+[12 - Rol de ejecucion en aws lambda](https://docs.aws.amazon.com/lambda/latest/dg/lambda-intro-execution-role.html)
+
+[13 - AWS Servless apllication respository](https://aws.amazon.com/es/serverless/serverlessrepo/)
+
+[14 - Informatica sin servidor aws](https://aws.amazon.com/es/serverless/)
+
+Unidad 23 (AWS S3 Buckets)
+----
+
+[1 - ]()
+
+[2 - ]()
+
+[3 - ]()
+
+[4 - ]()
+
+[5 - ]()
+
+[6 - ]()
+
+[7 - ]()
+
+[8 - ]()
